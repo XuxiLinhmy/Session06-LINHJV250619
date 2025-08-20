@@ -1,0 +1,42 @@
+/* Tạo một trang web giới thiệu */
+/* Luyện tập với các thuộc tính CSS */
+
+body {
+  font-feature-settings: arial;
+  margin: 0;
+  padding: 0;
+  background: white;
+  color: black;
+  text-align: center;
+}
+header {
+  background-color: rgb(88, 147, 202);
+  color: white;
+  padding: 10px 0px;
+}
+head h1 {
+  margin: 0;
+}
+nav a {
+  color: white;
+  margin: 0px 15px;
+  text-decoration-line: none;
+}
+.intro {
+  margin: 40px;
+  width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.intro img {
+  width: 60px;
+  height: 60px;
+  border-radius: 60%;
+}
+footer {
+  background-color: rgb(183, 175, 175);
+  padding: 20px 10px;
+  font-size: 15px;
+}
